@@ -8,6 +8,12 @@ The project also avoids hardcoded Wi-Fi credentials. On first startup, the clock
 
 This project is released under the MIT License. Development was AI-assisted with OpenAI Codex.
 
+## Screen layout
+
+The clock uses a 320×240 landscape layout with bitmap artwork positioned at native size:
+
+![Internet Clock V2.0 screen layout](assets/Internet_Clock_Screen_layout_240x320.png)
+
 The project has two sensor builds:
 
 | Build | Sensor | Arduino sketch |

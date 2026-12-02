@@ -9,6 +9,12 @@ The V2.1 sketches use the same hardware and display behavior but add encrypted c
 
 The display, SD-card artwork, Wi-Fi setup, time service, and screen behavior are otherwise the same.
 
+## Screen layout
+
+The display uses the following 320×240 landscape composition. The bitmap images are drawn at their stored dimensions without scaling.
+
+![Internet Clock screen layout](assets/Internet_Clock_Screen_layout_240x320.png)
+
 ## Wiring
 
 The V2.0 sketches use an ESP8266 Thing Dev-style board, an SPI ILI9341 display, an SPI microSD card, and one I²C time-of-flight sensor. The VL53L0X and VL6180X use the same wiring.
