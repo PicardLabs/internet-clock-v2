@@ -8,12 +8,6 @@ The project also avoids hardcoded Wi-Fi credentials. On first startup, the clock
 
 This project is released under the MIT License. Development was AI-assisted with OpenAI Codex.
 
-## Screen layout
-
-The clock uses a 320×240 landscape layout with bitmap artwork positioned at native size:
-
-![Internet Clock V2.0 screen layout](assets/Internet_Clock_Screen_layout_240x320.png)
-
 The project has two sensor builds:
 
 | Build | Sensor | Arduino sketch |
@@ -27,6 +21,16 @@ The V2.1 secure builds add AES-256-CTR encryption and HMAC-SHA256 authentication
 |---|---|---|
 | V2.1 VL53L0X | Adafruit VL53L0X | `Internet_Clock_V2_1_VL53L0X.ino` |
 | V2.1 VL6180X | Adafruit VL6180X | `Internet_Clock_V2_1_VL6180X.ino` |
+
+The V2.2 secure sensor-stability builds add hysteresis, presence/absence confirmation timing, and range-error hold behavior:
+
+| V2.2 VL53L0X | Adafruit VL53L0X | `Internet_Clock_V2_2_VL53L0X.ino` |
+| V2.2 VL6180X | Adafruit VL6180X | `Internet_Clock_V2_2_VL6180X.ino` |
+
+The Kitchen OLED V2.2 builds apply the same stable presence logic to the pulse-width sensor input:
+
+- `KitchenClock_V10_Provisioned.ino`
+- `KitchenClock_V10_ButtonProvisioned.ino`
 
 The V2.0 builds use the original provisioning header. The V2.1 builds use the secure provisioning header. All builds use the same display layout, bitmap files, screen blanking behavior, and SD-card bitmap reader.
 
@@ -103,4 +107,4 @@ Keep `ClockProvisioning.h` in the same Arduino sketch folder or otherwise availa
 
 See [Internet_Clock_V2_1_Manual.md](Internet_Clock_V2_1_Manual.md) for setup and operation.
 
-The secure provisioning implementation is in `ClockProvisioningSecure.h` and is required by the V2.1 sketches.
+The V2.1 secure provisioning implementation is in `ClockProvisioningSecure.h`. The V2.2 sketches use `ClockProvisioningSecure_V2_2.h`.
